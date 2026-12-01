@@ -1,0 +1,28 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: Figtree, system-ui, sans-serif;
+  --color-bg: light-dark(#ffffff, #0e1116);
+  --color-ink: light-dark(#14181f, #e8ecf2);
+  --color-muted: light-dark(#5b6472, #9aa4b2);
+  --color-line: light-dark(#e3e7ee, #262c36);
+  --color-card: light-dark(#f6f8fb, #161b23);
+  --color-primary: light-dark(#0a5cff, #5b93ff);
+  --color-success: light-dark(#00875a, #2fd08a);
+  --color-seg: light-dark(#dfe6f3, #28303d);
+}
+
+:root {
+  color-scheme: light dark;
+}
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font: 16px/1.55 var(--font-sans);
+  overflow-x: clip;
+}
+.hatch {
+  background: repeating-linear-gradient(135deg, var(--color-seg) 0 8px, transparent 8px 14px);
+  opacity: 0.8;
+}
